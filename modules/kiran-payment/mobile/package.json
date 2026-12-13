@@ -57,7 +57,7 @@
   },
   "devDependencies": {
     "@capacitor/android": "^7.6.9",
-    "@capacitor/cli": "^7.4.3",
+    "@capacitor/cli": "^9.2.0",
     "@capacitor/ios": "^7.4.3",
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.2.0",
